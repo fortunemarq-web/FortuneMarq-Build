@@ -84,6 +84,9 @@ export default function SiteFooter() {
           <strong>FortuneMarq Media &amp; Marketing</strong> is the registered trade name of
           Sayed&nbsp;Jabeer (Proprietor). GSTIN&nbsp;29ICWPS9816Q1ZS · Galaxy&nbsp;Mall,
           1st&nbsp;Floor, Shop&nbsp;43, J.C&nbsp;Nagar, Hubballi, Karnataka&nbsp;580020, India.
+          <br />
+          <a href="https://catalmarq.com" style={{ textDecoration: "underline" }}>CatalMarq</a>{" "}
+          is a product of FortuneMarq Media &amp; Marketing.
         </p>
 
         <div className="fm-footer-bottom">
